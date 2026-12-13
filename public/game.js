@@ -58,7 +58,7 @@ document.getElementById('btn-create').onclick = () => {
 document.getElementById('btn-join').onclick = () => {
   const code = document.getElementById('room-code').value.trim().toUpperCase();
   const name = document.getElementById('player-name').value.trim() || 'Player';
-  if (!code) return alert('Введи код комнаты');
+  if (!code) return alert('Код комнаты');
 
   socket.emit('join-room', { code, playerName: name }, (res) => {
     if (res.success) {
