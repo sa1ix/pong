@@ -1,0 +1,20 @@
+{
+  "name": "neon-pong",
+  "version": "1.0.0",
+  "description": "Cool multiplayer Neon Pong with AI mode and shareable rooms",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["pong", "multiplayer", "socket.io", "game"],
+  "author": "sa1ix",
+  "license": "MIT"
+}
